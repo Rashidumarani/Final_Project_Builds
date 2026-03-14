@@ -1,0 +1,8 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="PSDImporterCustomPacker.csproj" />
+  <Project Path="Unity.2D.Animation.Samples.Runtime.csproj" />
+  <Project Path="Unity.2D.Animation.Samples.Editor.csproj" />
+  <Project Path="Unity.2D.Animation.Samples.Dependency.csproj" />
+  <Project Path="AimingRig.csproj" />
+</Solution>
